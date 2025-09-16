@@ -1,3 +1,20 @@
+/* table screen */
+@media (max-width: 768px) {
+}
+/* mobile screen */
+@media (max-width: 467px) {
+  .img {
+    align-items: center;
+    margin-top: 50px;
+  }
+  .img img {
+    width: 300px;
+    height: 150px;
+  }
+  .img h2 {
+    font-size: 12px;
+  }
+}
 * {
   margin: 0;
   padding: 0;
@@ -30,7 +47,7 @@ img {
 .img {
   justify-items: center;
   margin-top: 20px;
-  margin-right: 140px;
+  /* margin-right: 140px; */
   margin-bottom: 40px;
 }
 .img h2 {
@@ -270,13 +287,21 @@ footer {
 }
 .input-3:hover {
   box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 2px 3px #9cd6ec;
 }
+.matric:focus {
+  /* .matric:active { */
+  border: 3px solid #9cd6ec;
+  background-color: #999;
+  background-color: transparent;
+}
+/* .input-3:focus,
 .input-3:active {
   box-shadow: 0 2px 2px aqua;
   border: 2px solid aqua;
   background-color: #999;
   background-color: transparent;
-}
+} */
 .matric {
   flex-grow: 1;
   padding: 10px 15px;
@@ -306,11 +331,14 @@ footer {
 .login-add {
   background-color: #c0a062;
   color: black;
-  padding: 10px 20px;
+  padding: 8px 25px;
   text-align: center;
   border-radius: 4px;
   border: 1px solid #c0a062;
   cursor: pointer;
+}
+.login-add:active {
+  border: 3px solid #9cd6ec;
 }
 .flex {
   display: flex;
@@ -367,7 +395,7 @@ footer {
   border: 1px solid red;
   padding: 8px;
   text-align: center;
-  border-radius: 4px;
+  border-radius: 2px;
   background-color: #c0a062;
 }
 .create-acct a:link,
@@ -379,12 +407,18 @@ footer {
 .create-post a {
   color: #fff;
 }
+.create-acct:active,
+.create-post:active {
+  outline: 3px solid rgba(32, 168, 216, 0.5);
+  outline-offset: 1.6px;
+  /* box-shadow: 0 0 0 0.2rem rgba(32, 168, 216, 0.5); */
+}
 .create-post {
   margin-bottom: 60px;
 }
 .create-acct:active,
 .create-post:active {
-  box-shadow: 0 4px 10px aqua;
+  box-shadow: 0 4px 10px #9cd6ec;
 }
 
 /* demacation */
@@ -440,9 +474,9 @@ footer {
 .surname:hover {
   box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
 }
-.surname:active {
-  box-shadow: 0 2px 2px aqua;
-  border: 2px solid aqua;
+.intro:focus {
+  box-shadow: 0 2px 2px #9cd6ec;
+  border: 3px solid #9cd6ec;
   background-color: #999;
   background-color: transparent;
 }
@@ -470,6 +504,10 @@ footer {
   border: 0.5px solid #d83a3a;
   margin-bottom: 10px;
   cursor: pointer;
+}
+.btn-account:active {
+  outline: 3px solid rgba(32, 168, 216, 0.5);
+  outline-offset: 0.5px;
 }
 .down-account {
   background-color: #f0f3f5;
@@ -510,6 +548,9 @@ footer {
   border-radius: 4px;
   border: 1px solid #c0a062;
   cursor: pointer;
+}
+.verification--btn:active {
+  border: 3px solid rgba(32, 168, 216, 0.5);
 }
 .verification-a {
   color: #d83a3a;
@@ -584,10 +625,10 @@ footer {
   color: black;
   border: 1px solid #c0a062;
 }
-.reset-password:hover,
+/* .reset-password:hover, */
 .reset-password:active {
-  box-shadow: 0 2px 5px aqua;
-  border: 1px solid aqua;
+  /* box-shadow: 0 2px 5px aqua; */
+  border: 3px solid #9cd6ec;
 }
 .reset a {
   color: red;
@@ -694,15 +735,12 @@ footer {
   margin-right: 50px;
   outline: none;
 }
-.no-form:active,
-.no-form:hover,
-.input-statu:active,
-.input-statu:hover {
-  border: 2px solid #20a8d8;
+.no-form input:focus,
+.input-statu:focus {
+  border: 3px solid #20a8d8;
   border-radius: 6px;
-  box-shadow: 0 2px 5px #20a8d8;
+  /* box-shadow: 0 2px 5px #20a8d8; */
 }
-
 .btn-status {
   color: #fff;
   background-color: #c0a062;
@@ -712,6 +750,9 @@ footer {
   border: 1px solid #c0a062;
   border-radius: 4px;
   margin-bottom: 20px;
+}
+.btn-status:active {
+  border: 3px solid rgba(32, 168, 216, 0.5);
 }
 .about-ladoke {
   width: 1100px;
